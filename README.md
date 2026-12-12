@@ -10,7 +10,7 @@ A two-device browser demo inspired by visual proximity pairing. It is not Apple 
 npm start
 ```
 
-Open the printed URL on the first device, select **Create a pairing pulse**, then use **Scan a pulse** from the second device. The QR payload is a temporary session ID; the animated orb is the visual treatment around it. Once paired, the phones can exchange short messages through the local demo server.
+Open the printed URL on the first device, select **Create a pairing pulse**, then use **Scan a pulse** from the second device. The QR payload is a temporary session ID; the animated orb is the visual treatment around it. Once pa0ired, the phones can exchange short messages through the local demo server.
 
 ## Important prototype limitations
 
